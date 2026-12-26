@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    
+    background: url(./rasm.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%  100%;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.soat{
+    width: 620px;
+    height: 430px;
+    border-radius: 20px;
+    background-color: aqua;
+    color: aliceblue;
+    margin-top: 140px;
+    background: none;
+    border: 0.5px solid;
+    box-shadow: 1px 1px 30px 1px rgb(104, 141, 187);
+    align-items: center;
+}
+h1{
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    
+}
+.d{
+    margin-left: 20px;
+}
+
+.d1{
+    margin-right: 30px;
+}
+
+.n1{
+    word-spacing: 25px;
+    font-size: 15px;
+    color: rgb(191, 196, 201);
+    
+}
+
+
+
+.n2{
+    word-spacing: 45px;
+    font-size: 20px;
+    color: rgb(166, 174, 174);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    word-spacing: 35px;
+}
+
+button{
+    width: 200px;
+    height: 60px;
+    border-radius: 20px;
+    background: none;
+    color: aliceblue;
+    font-size: 20px;
+    box-shadow: 1px 1px 15px 1px aliceblue;
+    margin-top: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.so{
+    margin-top: 70px;
+}
